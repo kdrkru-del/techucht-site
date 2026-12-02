@@ -57,7 +57,7 @@ export default {
       }
       if (request.method === 'POST') {
         const bodyText = await request.text();
-        const upstream = await fetch('https://zelsrez-leads.roman-k-0b3.workers.dev/api/lead', {
+        const upstream = await fetch('https://api.tehuchet24.ru/api/lead/tehuchet', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -135,8 +135,9 @@ const publicConfig = {
   TELEGRAM_URL: site.telegram,
   MAX_URL: site.maxUrl,
   EMAIL: site.email,
+  LEAD_GATEWAY_URL: site.formEndpoint,
   FORM_ENDPOINT: site.formEndpoint,
-  FALLBACK_FORM_ENDPOINT: `https://formsubmit.co/ajax/${site.email}`,
+  FALLBACK_FORM_ENDPOINT: 'https://zelsrez-leads.roman-k-0b3.workers.dev/api/lead',
   YANDEX_METRIKA_ID: site.yandexMetrikaId,
   DOCUMENT_LISTS: documentLists,
 };

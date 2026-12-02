@@ -15,7 +15,7 @@ export const site = {
   emailHref: 'mailto:techuchet24@ya.ru',
   hours: 'Ежедневно с 08:00 до 19:00',
   baseUrl: 'https://tehuchet24.ru',
-  formEndpoint: 'https://zelsrez-leads.roman-k-0b3.workers.dev/api/lead',
+  formEndpoint: 'https://api.tehuchet24.ru/api/lead/tehuchet',
   yandexMetrikaId: '111852031',
 };
 
