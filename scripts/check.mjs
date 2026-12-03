@@ -17,11 +17,11 @@ const htmlFiles = [
 
 const requiredMain = [
   '<title>Оформление спецтехники в Гостехнадзоре — постановка, снятие и техосмотр | ТехУчёт</title>',
-  'content="Центр сопровождения в Гостехнадзоре «ТехУчёт»: постановка спецтехники на учёт, снятие с учёта, техосмотр, перерегистрация и восстановление ПСМ и СТС. От 5 000 ₽."',
+  'content="Центр сопровождения в Гостехнадзоре «ТехУчёт»: постановка спецтехники на учёт, снятие с учёта, техосмотр, перерегистрация и восстановление ПСМ и СТС. От 4 000 ₽."',
   'Регистрация и техосмотр спецтехники — без очередей и визитов',
   'Центр сопровождения в Гостехнадзоре',
   'Берём на себя постановку на учёт, снятие и техосмотр любой самоходной техники.',
-  'От 5 000 ₽',
+  'От 4 000 ₽',
   'Без привоза техники',
   'Берём оформление на себя',
   'Один специалист сопровождает вашу задачу',
@@ -89,7 +89,7 @@ const main = await readFile(join(root, 'index.html'), 'utf8');
 for (const value of requiredMain) {
   if (!main.includes(value)) errors.push(`index.html: required text missing "${value}"`);
 }
-if (!main.includes('"price":"5000"')) errors.push('index.html: schema.org price 5000 missing');
+if (!main.includes('"price":"4000"')) errors.push('index.html: schema.org price 4000 missing');
 for (const value of ['href="vosstanovlenie-psm/"']) {
   if (!main.includes(value)) errors.push(`index.html: document recovery link missing "${value}"`);
 }
@@ -379,15 +379,15 @@ for (const page of servicePages) {
   const html = await readFile(join(root, file), 'utf8');
   if (!html.includes('<nav class="breadcrumbs"')) errors.push(`${file}: missing visible breadcrumbs nav`);
   if (page.key === 'complex_case') {
-    if (html.includes('"price":"') || html.includes('5 000 ₽') || html.includes('15 000 ₽')) {
+    if (html.includes('"price":"') || html.includes('4 000 ₽') || html.includes('14 000 ₽')) {
       errors.push(`${file}: complex_case must not contain a fixed starting price`);
     }
     if (!html.includes('Стоимость рассчитывается после уточнения ситуации')) {
       errors.push(`${file}: complex_case missing individual pricing wording`);
     }
   } else {
-    if (!html.includes('"price":"5000"') || !html.includes('от 5 000 ₽')) {
-      errors.push(`${file}: standard service page must have "price":"5000" and "от 5 000 ₽"`);
+    if (!html.includes('"price":"4000"') || !html.includes('от 4 000 ₽')) {
+      errors.push(`${file}: standard service page must have "price":"4000" and "от 4 000 ₽"`);
     }
   }
 }

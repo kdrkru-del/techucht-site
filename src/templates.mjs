@@ -132,8 +132,8 @@ function serviceSchema({ name, description, url, areaServed = null, includePrice
     ? {
         '@type': 'Offer',
         priceCurrency: 'RUB',
-        price: '5000',
-        description: 'Стоимость от 5 000 ₽. Точная стоимость определяется после уточнения задачи.',
+        price: '4000',
+        description: 'Стоимость от 4 000 ₽. Точная стоимость определяется после уточнения задачи.',
       }
     : {
         '@type': 'Offer',
@@ -162,7 +162,7 @@ function mainOfferBenefits() {
     <li class="offer-benefits__item offer-benefits__item--accent"><strong>Без привоза техники</strong></li>
     <li class="offer-benefits__item"><span>Без личных визитов</span></li>
     <li class="offer-benefits__item offer-benefits__item--price">
-      <strong class="price-value">от 5 000 ₽</strong>
+      <strong class="price-value">от 4 000 ₽</strong>
       <span class="price-caption">Стоимость услуг</span>
     </li>
     <li class="offer-benefits__item"><span>По договору</span></li>
@@ -288,7 +288,7 @@ function workConditionsBlock() {
   </section>`;
 }
 
-function offerBenefits(term = '3–5', region = '', priceText = 'от 5 000 ₽') {
+function offerBenefits(term = '3–5', region = '', priceText = 'от 4 000 ₽') {
   const regionItem = region ? `<li class="offer-benefits__item"><span>${region}</span></li>` : '';
   return `<ul class="offer-benefits" id="price"><li class="offer-benefits__item offer-benefits__item--price"><strong class="price-value">${priceText}</strong><span class="price-caption">Стоимость услуг</span></li><li class="offer-benefits__item offer-benefits__item--term"><strong class="price-value">${term} рабочих дней</strong><span class="price-caption">Ориентировочный срок</span></li><li class="offer-benefits__item"><span>По договору</span></li>${regionItem}<li class="offer-benefits__item"><span>Для физлиц и организаций</span></li><li class="offer-benefits__item offer-benefits__item--full"><span>Без очередей и личных визитов в Гостехнадзор</span></li></ul>`;
 }
@@ -396,7 +396,7 @@ function serviceNavigation() {
     {
       title: 'Регистрация спецтехники',
       desc: 'Оформление постановки самоходной техники на учёт в Гостехнадзоре. Сопровождение под ключ до получения СТС и номеров.',
-      meta: '<strong>от 5 000 ₽</strong> · 3–5 рабочих дней',
+      meta: '<strong>от 4 000 ₽</strong> · 3–5 рабочих дней',
       service: 'Постановка на учёт',
       event: 'registration',
       url: 'registraciya/',
@@ -405,7 +405,7 @@ function serviceNavigation() {
     {
       title: 'Снятие спецтехники с учёта',
       desc: 'Сопровождение снятия самоходной техники с регистрационного учёта в Гостехнадзоре при продаже, смене владельца или утилизации.',
-      meta: '<strong>от 5 000 ₽</strong> · 2–5 рабочих дней',
+      meta: '<strong>от 4 000 ₽</strong> · 2–5 рабочих дней',
       service: 'Снятие с учёта',
       event: 'deregistration',
       url: 'snyatie-s-ucheta/',
@@ -414,7 +414,7 @@ function serviceNavigation() {
     {
       title: 'Перерегистрация спецтехники',
       desc: 'Внесение изменений в регистрационные данные Гостехнадзора при смене собственника, договора лизинга или реквизитов.',
-      meta: '<strong>от 5 000 ₽</strong> · 3–5 рабочих дней',
+      meta: '<strong>от 4 000 ₽</strong> · 3–5 рабочих дней',
       service: 'Внесение изменений',
       event: 'registration',
       url: 'registraciya/#pereregistraciya',
@@ -423,7 +423,7 @@ function serviceNavigation() {
     {
       title: 'Техосмотр и диагностические карты',
       desc: 'Техосмотр спецтехники в Гостехнадзоре без привоза техники, а также оформление техосмотра и диагностических карт для грузовых и легковых авто.',
-      meta: '<strong>от 5 000 ₽</strong> · Спецтехника и грузовые авто',
+      meta: '<strong>от 4 000 ₽</strong> · Спецтехника и грузовые авто',
       service: 'Технический осмотр',
       event: 'inspection',
       url: 'tehosmotr/',
@@ -432,7 +432,7 @@ function serviceNavigation() {
     {
       title: 'Права на спецтехнику и авто',
       desc: 'Замена просроченных прав, получение дубликата при утере, а также обучение, подготовка и сдача экзаменов на спецтехнику и автомобиль.',
-      meta: '<strong>от 5 000 ₽</strong> · Замена, дубликат, обучение',
+      meta: '<strong>от 4 000 ₽</strong> · Замена, дубликат, обучение',
       service: 'Права и обучение (спецтехника / авто)',
       event: 'prava',
       url: 'prava/',
@@ -441,7 +441,7 @@ function serviceNavigation() {
     {
       title: 'Восстановление ПСМ и СТС',
       desc: 'Помогаем получить дубликат ПСМ или оформить <a class="text-link" href="vosstanovlenie-sts/">восстановление СТС</a> в Гостехнадзоре при утрате либо повреждении.',
-      meta: '<strong>от 5 000 ₽</strong> · 3–5 рабочих дней',
+      meta: '<strong>от 4 000 ₽</strong> · 3–5 рабочих дней',
       service: 'Восстановление ПСМ и СТС',
       event: 'restore_psm',
       url: 'vosstanovlenie-psm/',
@@ -1129,7 +1129,7 @@ function faqBlock(items = faq) {
   return `<div class="faq-list">${items.map(([question, answer], index) => `<article class="faq-item"><h3><button type="button" aria-expanded="${index === 0 ? 'true' : 'false'}" data-faq-button><span>${question}</span><span class="faq-icon" aria-hidden="true">+</span></button></h3><div class="faq-answer"${index === 0 ? '' : ' hidden'}><p>${answer}</p></div></article>`).join('')}</div>`;
 }
 
-function contactPanel(region = null, priceText = 'от 5 000 ₽') {
+function contactPanel(region = null, priceText = 'от 4 000 ₽') {
   const regionRow = region ? `<div><dt>Регион</dt><dd>${region}</dd></div>` : `<div><dt>Сопровождение</dt><dd>Под ключ</dd></div>`;
   return `<aside class="contact-panel">
     <a class="contact-panel__primary track-phone" href="${site.phoneHref}">${site.phone}</a>
@@ -1171,7 +1171,7 @@ function serviceProcessAndPricingSection(page) {
         ['3. Подача в Гостехнадзор и осмотр', 'Сопровождаем подачу комплекта документов и процедуру сверки номерных агрегатов без необходимости везти спецтехнику в инспекцию.'],
         ['4. Получение СТС и госзнака', 'Через 3–5 рабочих дней передаём вам свидетельство о регистрации (СТС), государственный регистрационный знак и ПСМ с отметкой о постановке на учёт.'],
       ],
-      priceNote: 'Стоимость сопровождения постановки спецтехники на учёт — от 5 000 ₽. Государственные пошлины Гостехнадзора (за выдачу госномера, свидетельства о регистрации и внесение изменений в ПСМ) оплачиваются отдельно по официальным реквизитам.',
+      priceNote: 'Стоимость сопровождения постановки спецтехники на учёт — от 4 000 ₽. Государственные пошлины Гостехнадзора (за выдачу госномера, свидетельства о регистрации и внесение изменений в ПСМ) оплачиваются отдельно по официальным реквизитам.',
     },
     deregistration: {
       heading: 'Сроки, стоимость и порядок снятия спецтехники с учёта',
@@ -1182,7 +1182,7 @@ function serviceProcessAndPricingSection(page) {
         ['3. Сдача госномера и сопровождение в ведомстве', 'Представляем интересы собственника в подразделении Гостехнадзора и сдаём государственный регистрационный знак.'],
         ['4. Выдача документов с отметкой о снятии', 'Вы получаете бумажный ПСМ с печатью о снятии с учёта (или обновлённый статус в ЭПСМ) либо документ об утилизации машины.'],
       ],
-      priceNote: 'Стоимость сопровождения снятия с учёта — от 5 000 ₽. Для юридических лиц работаем по договору с безналичным расчётом и закрывающими документами, включая массовое снятие с учёта парков техники.',
+      priceNote: 'Стоимость сопровождения снятия с учёта — от 4 000 ₽. Для юридических лиц работаем по договору с безналичным расчётом и закрывающими документами, включая массовое снятие с учёта парков техники.',
     },
     inspection: {
       heading: 'Как проходит техосмотр спецтехники, сроки и стоимость',
@@ -1193,7 +1193,7 @@ function serviceProcessAndPricingSection(page) {
         ['3. Сопровождение процедуры в Гостехнадзоре', 'Берём взаимодействие с инспекцией на себя без необходимости транспортировать технику на эвакуаторе.'],
         ['4. Получение результата', 'Передаём оформленное свидетельство о прохождении технического осмотра или акт осмотра самоходной машины.'],
       ],
-      priceNote: 'Стоимость сопровождения техосмотра — от 5 000 ₽ за единицу. Для корпоративных парков спецтехники рассчитываем смету по списку машин и работаем по официальному договору.',
+      priceNote: 'Стоимость сопровождения техосмотра — от 4 000 ₽ за единицу. Для корпоративных парков спецтехники рассчитываем смету по списку машин и работаем по официальному договору.',
     },
     restore_psm: {
       heading: 'Порядок получения дубликата ПСМ, сроки и стоимость',
@@ -1204,7 +1204,7 @@ function serviceProcessAndPricingSection(page) {
         ['3. Обращение в Гостехнадзор', 'Подаём комплект в подразделение Гостехнадзора и сопровождаем процедуру сверки учётных и заводских данных машины.'],
         ['4. Получение дубликата ПСМ', 'Передаём собственнику новый дубликат паспорта самоходной машины и, при необходимости, сразу оформляем постановку на учёт.'],
       ],
-      priceNote: 'Стоимость сопровождения восстановления ПСМ — от 5 000 ₽. Точная сумма зависит от того, состояла ли техника на учёте в Гостехнадзоре и какие документы сохранились у владельца.',
+      priceNote: 'Стоимость сопровождения восстановления ПСМ — от 4 000 ₽. Точная сумма зависит от того, состояла ли техника на учёте в Гостехнадзоре и какие документы сохранились у владельца.',
     },
     restore_sts: {
       heading: 'Порядок восстановления СТС, сроки и стоимость',
@@ -1215,7 +1215,7 @@ function serviceProcessAndPricingSection(page) {
         ['3. Подача комплекта в инспекцию', 'Представляем документы в Гостехнадзор для оформления дубликата свидетельства и внесения новой серии СТС в ПСМ.'],
         ['4. Передача нового СТС собственнику', 'Вы получаете новое свидетельство о регистрации самоходной машины и ПСМ с актуальной отметкой Гостехнадзора.'],
       ],
-      priceNote: 'Стоимость сопровождения восстановления СТС — от 5 000 ₽. Работаем с физическими лицами, ИП и организациями по договору.',
+      priceNote: 'Стоимость сопровождения восстановления СТС — от 4 000 ₽. Работаем с физическими лицами, ИП и организациями по договору.',
     },
     prava: {
       heading: 'Схема работы: замена, восстановление и обучение на права',
@@ -1226,7 +1226,7 @@ function serviceProcessAndPricingSection(page) {
         ['3. Подготовка и сдача экзаменов', 'Организуем теоретическую и практическую подготовку, помогаем записаться на экзамены и сопровождаем процедуру сдачи.'],
         ['4. Выдача готового удостоверения', 'Сопровождаем финальное обращение до получения вами обновлённых прав, официального дубликата или нового удостоверения с открытыми категориями.'],
       ],
-      priceNote: 'Стоимость сопровождения — от 5 000 ₽. Окончательная сумма зависит от выбранной услуги (замена истёкших прав, получение дубликата или полный курс обучения с нуля на спецтехнику / авто) и фиксируется по договору до начала работ.',
+      priceNote: 'Стоимость сопровождения — от 4 000 ₽. Окончательная сумма зависит от выбранной услуги (замена истёкших прав, получение дубликата или полный курс обучения с нуля на спецтехнику / авто) и фиксируется по договору до начала работ.',
     },
     complex_case: {
       heading: 'Как мы решаем сложные случаи и отказы Гостехнадзора',
@@ -1421,7 +1421,7 @@ function serviceExtraSection(page) {
 
 export function mainPage() {
   const title = 'Оформление спецтехники в Гостехнадзоре — постановка, снятие и техосмотр | ТехУчёт';
-  const description = 'Центр сопровождения в Гостехнадзоре «ТехУчёт»: постановка спецтехники на учёт, снятие с учёта, техосмотр, перерегистрация и восстановление ПСМ и СТС. От 5 000 ₽.';
+  const description = 'Центр сопровождения в Гостехнадзоре «ТехУчёт»: постановка спецтехники на учёт, снятие с учёта, техосмотр, перерегистрация и восстановление ПСМ и СТС. От 4 000 ₽.';
   const canonical = `${site.baseUrl}/`;
   return `<!DOCTYPE html>
 <html lang="ru">
@@ -1456,7 +1456,7 @@ ${head({
           <p class="hero__subtitle">Берём на себя постановку на учёт, снятие и техосмотр любой самоходной техники. Оформляем в Москве, МО и по всей России. Быстро, по договору, с закрывающими документами.</p>
           <ul class="hero__badges">
             <li>Без привоза техники</li>
-            <li>От 5 000 ₽</li>
+            <li>От 4 000 ₽</li>
             <li>3–5 рабочих дней</li>
             <li>Для физлиц и организаций</li>
           </ul>
@@ -1693,7 +1693,7 @@ export function servicePage(page) {
   const pageFaq = page.faq;
   const breadcrumbLabel = page.breadcrumbName || page.short;
   const isComplexCase = page.key === 'complex_case';
-  const servicePriceText = isComplexCase ? 'Стоимость рассчитывается после уточнения ситуации' : 'от 5 000 ₽';
+  const servicePriceText = isComplexCase ? 'Стоимость рассчитывается после уточнения ситуации' : 'от 4 000 ₽';
   const breadcrumb = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -1952,7 +1952,7 @@ ${head({
 export function spbSubdomainMainPage() {
   const canonical = `${spbSite.baseUrl}/`;
   const title = 'Оформление спецтехники в Гостехнадзоре — Санкт-Петербург, ЛО и вся Россия | ТехУчёт';
-  const description = 'Центр сопровождения в Гостехнадзоре «ТехУчёт» в Санкт-Петербурге: регистрация спецтехники, снятие с учёта, техосмотр, перерегистрация, восстановление ПСМ и СТС по СПб, ЛО и всей России. От 5 000 ₽.';
+  const description = 'Центр сопровождения в Гостехнадзоре «ТехУчёт» в Санкт-Петербурге: регистрация спецтехники, снятие с учёта, техосмотр, перерегистрация, восстановление ПСМ и СТС по СПб, ЛО и всей России. От 4 000 ₽.';
   const regionalService = serviceSchema({
     name: 'Сопровождение регистрационных действий со спецтехникой в Гостехнадзоре Санкт-Петербурга, ЛО и по всей России',
     description,
@@ -2009,7 +2009,7 @@ ${head({
           <p class="hero__subtitle">Берём на себя постановку на учёт, снятие и техосмотр любой самоходной техники. Оформляем в Санкт-Петербурге, ЛО и по всей России. Быстро, по договору, с закрывающими документами.</p>
           <ul class="hero__badges">
             <li>Без привоза техники</li>
-            <li>От 5 000 ₽</li>
+            <li>От 4 000 ₽</li>
             <li>3–5 рабочих дней</li>
             <li>Для физлиц и организаций</li>
           </ul>
@@ -2105,7 +2105,7 @@ ${head({
 
     <section class="section section--alt" id="faq"><div class="container faq-layout"><div class="section-heading section-heading--left"><h2>Коротко о главном</h2><p>Остались вопросы по оформлению техники? Оставьте заявку на консультацию.</p></div>${faqBlock(mainFaq)}</div></section>
 
-    <section class="section lead-section" id="lead-form"><div class="container lead-layout">${contactPanel(null, 'от 5 000 ₽')}${simpleFinalForm({ title: 'Нужно оформить спецтехнику в Гостехнадзоре?', subtitle: 'Оставьте заявку — поможем с постановкой на учёт, снятием или техосмотром.', formName: 'СПб поддомен — главная' })}</div></section>
+    <section class="section lead-section" id="lead-form"><div class="container lead-layout">${contactPanel(null, 'от 4 000 ₽')}${simpleFinalForm({ title: 'Нужно оформить спецтехнику в Гостехнадзоре?', subtitle: 'Оставьте заявку — поможем с постановкой на учёт, снятием или техосмотром.', formName: 'СПб поддомен — главная' })}</div></section>
   </main>
   ${footer('', { homeHref: './', address: spbFooterAddress, description: spbFooterDesc, serviceLinks: spbServiceLinks })}
   ${callbackWidget()}
@@ -2122,7 +2122,7 @@ export function spbSubdomainServicePage(page) {
   const pageFaq = page.faq;
   const breadcrumbLabel = page.breadcrumbName || page.short;
   const isComplexCase = page.key === 'complex_case';
-  const servicePriceText = isComplexCase ? 'Стоимость рассчитывается после уточнения ситуации' : 'от 5 000 ₽';
+  const servicePriceText = isComplexCase ? 'Стоимость рассчитывается после уточнения ситуации' : 'от 4 000 ₽';
   const spbFooterAddress = 'Офис в Санкт-Петербурге: Санкт-Петербург, Московский проспект, 2, кабинет 18<br>Центральный офис: Москва, улица Космонавта Волкова, 20, кабинет 415';
   const spbFooterDesc = 'Сопровождение регистрационных действий со спецтехникой в Гостехнадзоре Санкт-Петербурга, Ленинградской области и по всей России.';
   const spbServiceLinks = [
@@ -2364,7 +2364,7 @@ ${head({
 
     <section class="section lead-section" id="page-form">
       <div class="container lead-layout">
-        ${contactPanel(null, 'от 5 000 ₽')}
+        ${contactPanel(null, 'от 4 000 ₽')}
         ${simpleFinalForm({
           id: 'spb-contacts-lead',
           prefix: '../',
