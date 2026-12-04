@@ -160,7 +160,7 @@ function serviceSchema({ name, description, url, areaServed = null, includePrice
 function mainOfferBenefits() {
   return `<ul class="offer-benefits" id="price">
     <li class="offer-benefits__item offer-benefits__item--accent"><strong>Без привоза техники</strong></li>
-    <li class="offer-benefits__item"><span>Без личных визитов</span></li>
+    <li class="offer-benefits__item"><span>Оформление под ключ</span></li>
     <li class="offer-benefits__item offer-benefits__item--price">
       <strong class="price-value">от 4 000 ₽</strong>
       <span class="price-caption">Стоимость услуг</span>
@@ -195,8 +195,8 @@ function takeCareBlock() {
           <div class="take-care-card__icon" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
-          <h3>Без личного посещения ведомства</h3>
-          <p>Берём сопровождение процедуры на себя.</p>
+          <h3>Подготовка комплекта документов</h3>
+          <p>Проверяем документы, готовим заявления и сопровождаем процедуру.</p>
         </article>
         <article class="take-care-card">
           <div class="take-care-card__icon" aria-hidden="true">
@@ -290,7 +290,7 @@ function workConditionsBlock() {
 
 function offerBenefits(term = '3–5', region = '', priceText = 'от 4 000 ₽') {
   const regionItem = region ? `<li class="offer-benefits__item"><span>${region}</span></li>` : '';
-  return `<ul class="offer-benefits" id="price"><li class="offer-benefits__item offer-benefits__item--price"><strong class="price-value">${priceText}</strong><span class="price-caption">Стоимость услуг</span></li><li class="offer-benefits__item offer-benefits__item--term"><strong class="price-value">${term} рабочих дней</strong><span class="price-caption">Ориентировочный срок</span></li><li class="offer-benefits__item"><span>По договору</span></li>${regionItem}<li class="offer-benefits__item"><span>Для физлиц и организаций</span></li><li class="offer-benefits__item offer-benefits__item--full"><span>Без очередей и личных визитов в Гостехнадзор</span></li></ul>`;
+  return `<ul class="offer-benefits" id="price"><li class="offer-benefits__item offer-benefits__item--price"><strong class="price-value">${priceText}</strong><span class="price-caption">Стоимость услуг</span></li><li class="offer-benefits__item offer-benefits__item--term"><strong class="price-value">${term} рабочих дней</strong><span class="price-caption">Ориентировочный срок</span></li><li class="offer-benefits__item"><span>По договору</span></li>${regionItem}<li class="offer-benefits__item"><span>Для физлиц и организаций</span></li><li class="offer-benefits__item offer-benefits__item--full"><span>Сопровождение оформления в Гостехнадзоре под ключ</span></li></ul>`;
 }
 
 function offerActions(service = 'Консультация', event = '') {
