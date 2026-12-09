@@ -57,7 +57,7 @@ export default {
       }
       if (request.method === 'POST') {
         const bodyText = await request.text();
-        const upstream = await fetch('https://api.tehuchet24.ru/api/lead/tehuchet', {
+        const upstream = await fetch('https://functions.yandexcloud.net/d4eu0m7rri5sbhsmhjfv', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',

@@ -23,7 +23,7 @@
     const data = event.data;
     if (!data || data.type !== 'TECHUCHET_LEAD_SUBMIT' || !data.id || !data.payload) return;
     try {
-      const response = await fetch(data.endpoint || "https://api.tehuchet24.ru/api/lead/tehuchet", {
+      const response = await fetch(data.endpoint || "https://functions.yandexcloud.net/d4eu0m7rri5sbhsmhjfv", {
         method: 'POST',
         headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
         body: JSON.stringify(data.payload),

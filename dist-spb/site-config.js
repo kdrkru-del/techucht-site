@@ -5,8 +5,8 @@ window.TECHUCHET_CONFIG = {
   "TELEGRAM_URL": "https://t.me/Romatran",
   "MAX_URL": "https://max.ru/u/f9LHodD0cOIyRnk4XSMp9LQv3nUe6pWwsL4DqMp_p80p0ISba6wNwFpIQy4",
   "EMAIL": "techuchet24@ya.ru",
-  "LEAD_GATEWAY_URL": "https://api.tehuchet24.ru/api/lead/tehuchet",
-  "FORM_ENDPOINT": "https://api.tehuchet24.ru/api/lead/tehuchet",
+  "LEAD_GATEWAY_URL": "https://functions.yandexcloud.net/d4eu0m7rri5sbhsmhjfv",
+  "FORM_ENDPOINT": "https://functions.yandexcloud.net/d4eu0m7rri5sbhsmhjfv",
   "FALLBACK_FORM_ENDPOINT": "https://zelsrez-leads.roman-k-0b3.workers.dev/api/lead",
   "YANDEX_METRIKA_ID": "111852031",
   "DOCUMENT_LISTS": {
