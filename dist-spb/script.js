@@ -579,8 +579,6 @@
   async function submitLead(event, form) {
     event.preventDefault();
 
-    form.dataset.submitted = 'true';
-
     if (form.dataset.submitting === 'true') return;
 
     const status = form.querySelector('[data-form-status]');
@@ -629,6 +627,8 @@
     try {
       const payload = await buildPayload(form);
       await sendLead(payload);
+      // Только после реальной отправки: иначе ошибка в полях отключала захват брошенного ввода
+      form.dataset.submitted = 'true';
       form.reset();
       setStatus(status, 'Заявка отправлена. Специалист свяжется с вами в рабочее время.', true);
       trackGoal('lead_form_success');
