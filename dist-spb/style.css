@@ -3823,3 +3823,26 @@ h3.nav-card__title {
 @media (max-width: 900px) {
   .logo__tagline { display: none; }
 }
+
+/* Шапка на телефонах: логотип, номер, WhatsApp и меню помещаются в одну строку */
+@media (max-width: 560px) {
+  .header > .container { width: calc(100% - 24px); }
+  .header__actions { min-width: 0; }
+  .menu-button { flex: 0 0 auto; }
+}
+@media (max-width: 430px) {
+  .header__inner, .header__actions { gap: 8px; }
+  .header .logo__img { height: 29px; }
+  .header__phone { font-size: 13.5px; }
+  .header__actions .quick-contact--whatsapp { padding: 6px 8px; }
+}
+@media (max-width: 380px) {
+  .header__inner, .header__actions { gap: 6px; }
+  .header .logo__img { height: 26px; }
+  .header__phone { font-size: 12.5px; }
+  .header__actions .quick-contact--whatsapp { min-height: 34px; padding: 4px 7px; font-size: 11px; }
+  .menu-button { width: 38px; height: 38px; padding: 6px; }
+}
+@media (max-width: 350px) {
+  .header__actions .quick-contact--whatsapp { display: none; }
+}

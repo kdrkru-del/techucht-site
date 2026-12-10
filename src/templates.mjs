@@ -39,8 +39,8 @@ function head({ title, description, canonical, prefix = '', schemas = [], robots
   <link rel="icon" type="image/png" href="${prefix}favicon.png?v=3">
   <link rel="shortcut icon" type="image/png" href="${prefix}favicon.png?v=3">
   <link rel="apple-touch-icon" href="${prefix}favicon.png?v=3">
-  <link rel="preload" href="${prefix}style.css?v=14" as="style">
-  <link rel="stylesheet" href="${prefix}style.css?v=14">
+  <link rel="preload" href="${prefix}style.css?v=15" as="style">
+  <link rel="stylesheet" href="${prefix}style.css?v=15">
   <script type="text/javascript">
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
     m[i].l=1*new Date();
