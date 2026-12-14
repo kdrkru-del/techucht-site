@@ -372,14 +372,14 @@ function pravaMainSection() {
       </div>
       <div class="problem-grid">
         <article class="problem-card">
-          <h3><a class="nav-card__title-link" href="tehosmotr/#diagnostika-avto">Грузовые автомобили и тягачи</a></h3>
+          <h3><a class="nav-card__title-link" href="#lead-form" data-modal-open>Грузовые автомобили и тягачи</a></h3>
           <p>Диагностические карты для малотоннажных и тяжёлых грузовиков (категории N1, N2, N3), самосвалов, седельных тягачей, бортовых машин, фургонов и прицепов.</p>
-          <a class="text-link" href="tehosmotr/#diagnostika-avto" data-select-service="Диагностическая карта для грузового авто">Подробнее по грузовым авто →</a>
+          <a class="text-link" href="#lead-form" data-modal-open data-select-service="Диагностическая карта для грузового авто">Подробнее по грузовым авто →</a>
         </article>
         <article class="problem-card">
-          <h3><a class="nav-card__title-link" href="tehosmotr/#diagnostika-avto">Для регистрации в ГИБДД и ОСАГО</a></h3>
+          <h3><a class="nav-card__title-link" href="#lead-form" data-modal-open>Для регистрации в ГИБДД и ОСАГО</a></h3>
           <p>Официальное внесение диагностической карты в систему ЕАИСТО для постановки на учёт, перерегистрации при смене владельца, оформления страховки и путевых листов.</p>
-          <a class="text-link" href="tehosmotr/#diagnostika-avto" data-select-service="Техосмотр и диагностическая карта">Оформить диагностическую карту →</a>
+          <a class="text-link" href="#lead-form" data-modal-open data-select-service="Техосмотр и диагностическая карта">Оформить диагностическую карту →</a>
         </article>
         <article class="problem-card">
           <h3><a class="nav-card__title-link" href="tehosmotr/">Для частных владельцев и автопарков</a></h3>
@@ -536,8 +536,8 @@ function commercialDetails(page) {
     return `<section class="section section--alt">
       <div class="container">
         <div class="section-heading section-heading--left">
-          <h2>Для какой техники и автотранспорта оформляем техосмотр</h2>
-          <p>Помогаем пройти технический осмотр как для самоходной спецтехники в Гостехнадзоре, так и для грузовых и легковых автомобилей (оформление диагностических карт ЕАИСТО):</p>
+          <h2>Для какой техники оформляем техосмотр</h2>
+          <p>Помогаем пройти государственный технический осмотр самоходной техники в Гостехнадзоре — без привоза техники на площадку:</p>
         </div>
         <div class="problem-grid">
           <article class="problem-card">
@@ -545,12 +545,12 @@ function commercialDetails(page) {
             <p>Ежегодный технический осмотр колёсных и гусеничных тракторов, складских вилочных и фронтальных погрузчиков, экскаваторов и дорожно-строительных машин с получением свидетельства ТО или <a class="text-link" href="#akt-osmotra">акта осмотра</a>.</p>
           </article>
           <article class="problem-card">
-            <h3>Грузовые и легковые автомобили</h3>
-            <p>Оформление официальных <a class="text-link" href="#diagnostika-avto">диагностических карт (ЕАИСТО)</a> для грузовых автомобилей (категории N1, N2, N3), тягачей, самосвалов, фургонов, прицепов и легкового автотранспорта для ГИБДД и ОСАГО.</p>
+            <h3>Снегоходы, квадроциклы и мототехника</h3>
+            <p>Техосмотр снегоходов, квадроциклов, мотовездеходов и другой техники, зарегистрированной в Гостехнадзоре.</p>
           </article>
           <article class="problem-card">
             <h3>Для автопарков юридических лиц и ИП</h3>
-            <p>Сопровождаем плановый техосмотр и оформление диагностических карт для строительных, логистических, складских и коммунальных предприятий по договору и безналичному расчёту.</p>
+            <p>Сопровождаем плановый техосмотр парков спецтехники для строительных, логистических, складских и коммунальных предприятий по договору и безналичному расчёту.</p>
           </article>
         </div>
       </div>
@@ -1357,41 +1357,7 @@ function serviceExtraSection(page) {
   }
 
   if (page.key === 'inspection') {
-    return `<section class="section section--alt service-detail" id="diagnostika-avto">
-      <div class="container">
-        <div class="section-heading section-heading--left">
-          <h2>Техосмотр и диагностические карты для грузовых и легковых автомобилей</h2>
-          <p>Помимо самоходных машин Гостехнадзора, мы помогаем пройти технический осмотр и оформить официальную диагностическую карту (с регистрацией в базе ЕАИСТО) для грузовых автомобилей, коммерческого транспорта, прицепов и легковых авто.</p>
-        </div>
-        <div class="service-detail__grid">
-          <div class="service-detail__panel">
-            <h3>Для какого автотранспорта оформляем</h3>
-            <ul class="check-list">
-              <li>Грузовые автомобили до 3,5 тонн и свыше 3,5 тонн (категории N1, N2, N3)</li>
-              <li>Седельные тягачи, самосвалы, бортовые грузовики, фургоны и рефрижераторы</li>
-              <li>Автокраны, манипуляторы, автовышки и спецтехника на автомобильном шасси</li>
-              <li>Прицепы и полуприцепы к грузовым автомобилям (категории O1–O4)</li>
-              <li>Легковые автомобили и коммерческий легковой транспорт</li>
-            </ul>
-          </div>
-          <div class="service-detail__panel">
-            <h3>Для каких задач нужна диагностическая карта</h3>
-            <ul class="check-list">
-              <li>Постановка автомобиля на учёт и перерегистрация при смене собственника в ГИБДД</li>
-              <li>Ежегодный обязательный техосмотр грузового и коммерческого транспорта</li>
-              <li>Выпуск грузовых машин на линию, оформление путевых листов и пропусков</li>
-              <li>Оформление полиса ОСАГО и соблюдение требований транспортного контроля</li>
-              <li>Комплексное обслуживание корпоративных автопарков по договору</li>
-            </ul>
-          </div>
-        </div>
-        <div class="service-detail__actions">
-          <button class="btn btn--primary" type="button" data-modal-open data-select-service="Диагностическая карта для грузового / легкового авто" data-lead-intent="order">Оформить диагностическую карту</button>
-          <p>Официальное оформление с занесением сведений в единую автоматизированную информационную систему технического осмотра (ЕАИСТО).</p>
-        </div>
-      </div>
-    </section>
-    <section class="section service-detail" id="akt-osmotra">
+    return `<section class="section service-detail" id="akt-osmotra">
       <div class="container">
         <div class="section-heading section-heading--left">
           <h2>Акт осмотра самоходной техники</h2>
