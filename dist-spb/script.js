@@ -1414,16 +1414,29 @@
     if (typeof localStorage !== 'undefined' && !localStorage.getItem('cookie_consent_accepted')) {
       const banner = document.createElement('div');
       banner.id = 'tu-cookie-banner';
-      banner.style.cssText = 'position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;background:#17324D;color:#f8fafc;padding:16px 20px;border-radius:10px;box-shadow:0 10px 25px rgba(0,0,0,0.3);z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12.5px;line-height:1.4;';
+      // На телефонах плашка стоит полосой под шапкой в потоке страницы: не закрывает WhatsApp, чат и кнопку заказа
       banner.innerHTML = `
-        <div>Мы используем cookie и аналитику для удобства работы с сайтом. Подробнее в <a href="/privacy/" target="_blank" style="color:#57a2e6;text-decoration:underline;">Политике конфиденциальности</a>.</div>
-        <button type="button" style="background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:6px;font-weight:600;cursor:pointer;white-space:nowrap;font-size:12px;">Принять</button>
+        <style>
+          #tu-cookie-banner{position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;background:#17324D;color:#f8fafc;padding:16px 20px;border-radius:10px;box-shadow:0 10px 25px rgba(0,0,0,0.3);z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12.5px;line-height:1.4;}
+          #tu-cookie-banner a{color:#57a2e6;text-decoration:underline;}
+          #tu-cookie-banner button{background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:6px;font-weight:600;cursor:pointer;white-space:nowrap;font-size:12px;}
+          @media (max-width:768px){
+            #tu-cookie-banner{position:static;max-width:none;padding:4px 16px;border-radius:0;box-shadow:none;z-index:auto;gap:12px;font-size:12px;line-height:1.35;}
+            #tu-cookie-banner button{min-height:36px;}
+            #tu-cookie-banner .tu-cookie-full{display:none;}
+            #tu-cookie-banner + main > .hero{padding-top:12px;}
+          }
+        </style>
+        <div>Мы используем cookie и аналитику<span class="tu-cookie-full"> для удобства работы с сайтом</span>. <a href="/privacy/" target="_blank">Подробнее<span class="tu-cookie-full"> в Политике конфиденциальности</span></a></div>
+        <button type="button">Принять</button>
       `;
       banner.querySelector('button').addEventListener('click', () => {
         localStorage.setItem('cookie_consent_accepted', 'true');
         banner.remove();
       });
-      document.body.appendChild(banner);
+      const header = document.querySelector('header');
+      if (header) header.after(banner);
+      else document.body.prepend(banner);
     }
   }
   if (document.readyState === 'loading') {
